@@ -1,6 +1,0 @@
-PIL/
-pillow.libs/
-pillow-12.2.0.dist-info/
-__pycache__/
-*.pyc
-*.zip
